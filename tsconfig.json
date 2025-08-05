@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    // Paths
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Module and Target
+    "target": "ES2020",
+    "module": "commonjs",
+
+    // Enable Node types
+    "lib": ["ES2020"],
+    "types": ["node"],
+
+    // Build Options
+    "sourceMap": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
